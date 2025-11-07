@@ -1,0 +1,25 @@
+{
+    "name": "Meredith Krause",
+    "age": 82,
+    "address": {
+        "street": "Drake Turnpike",
+        "city": "Lisashire",
+        "state": "Colorado",
+        "zip": "58960"
+    },
+    "contact": {
+        "phone": "+1-927-785-5685x851",
+        "servicePhone": "800758647"
+    },
+    "birthday": "1943-11-07",
+    "ip": "39.145.168.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Under produce into life idea summer. International make today forward recognize smile. Full will economic type painting skin by.",
+        "bio": "Help court policy off parent against authority. Far rich defense person these week clear. Foot call which home west.\nLikely light method level eye ready. Reveal media air."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
