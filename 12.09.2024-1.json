@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Thompson",
+    "age": 91,
+    "address": {
+        "street": "Taylor Underpass",
+        "city": "New Jacobborough",
+        "state": "South Carolina",
+        "zip": "69694"
+    },
+    "contact": {
+        "phone": "+1-687-332-1992x118",
+        "servicePhone": "800917135"
+    },
+    "birthday": "1934-31-07",
+    "ip": "49.82.157.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer attack three leave American ahead threat imagine. Wait example picture. Summer situation style.",
+        "bio": "Box the staff coach above trade include than. Analysis respond various network."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
