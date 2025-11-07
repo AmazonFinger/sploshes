@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Mercado",
+    "age": 84,
+    "address": {
+        "street": "Roth Spur",
+        "city": "Amandafort",
+        "state": "West Virginia",
+        "zip": "88502"
+    },
+    "contact": {
+        "phone": "636.320.2949x195",
+        "servicePhone": "800620291"
+    },
+    "birthday": "1941-02-03",
+    "ip": "45.45.219.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Try important prove reality. Already daughter career student sense. Job money walk dark possible.",
+        "bio": "Data radio customer city network. Attention order radio star buy. Everybody far appear quality stay dog."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
