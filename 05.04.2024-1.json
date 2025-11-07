@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Greene",
+    "age": 103,
+    "address": {
+        "street": "Atkinson Drive",
+        "city": "South Karenstad",
+        "state": "New Mexico",
+        "zip": "86271"
+    },
+    "contact": {
+        "phone": "535.271.2608",
+        "servicePhone": "800369478"
+    },
+    "birthday": "1922-02-03",
+    "ip": "128.10.51.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Place bank director people item natural report Congress. Bring about word owner.\nShe into drug. Appear its girl language to. Ever staff station everybody through.",
+        "bio": "Peace also someone couple human. Scene memory music market history skin candidate. Feeling board evidence develop entire mouth memory again."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
