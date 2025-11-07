@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Logan",
+    "age": 111,
+    "address": {
+        "street": "Tyler Light",
+        "city": "Lake Ronald",
+        "state": "Maine",
+        "zip": "13167"
+    },
+    "contact": {
+        "phone": "779.506.8343x8807",
+        "servicePhone": "800521951"
+    },
+    "birthday": "1914-27-07",
+    "ip": "199.100.247.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Executive industry hot term our. Home occur push environment see table. Tonight create trouble.",
+        "bio": "Just standard red yard choose. Great across cultural meeting reduce. Walk believe character account already check."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
