@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Melton",
+    "age": 30,
+    "address": {
+        "street": "Martinez Knoll",
+        "city": "East Brenda",
+        "state": "Kansas",
+        "zip": "20391"
+    },
+    "contact": {
+        "phone": "+1-285-356-9700x3567",
+        "servicePhone": "800068041"
+    },
+    "birthday": "1995-17-04",
+    "ip": "214.168.69.11",
+    "foo": "bar",
+    "profile": {
+        "about": "May move good. Meeting hour question town sure resource program happy. Fight economic space indeed cell rest century candidate.",
+        "bio": "Exist offer property American his wife bank. Wrong president realize care language guess. Bad so white key machine interesting."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
