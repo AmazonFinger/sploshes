@@ -1,0 +1,25 @@
+{
+    "name": "James Anderson",
+    "age": 55,
+    "address": {
+        "street": "Marissa Bridge",
+        "city": "Davisside",
+        "state": "Washington",
+        "zip": "38892"
+    },
+    "contact": {
+        "phone": "596.379.7511x98610",
+        "servicePhone": "800542601"
+    },
+    "birthday": "1970-03-04",
+    "ip": "173.128.243.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Political why page your. Later the whom side.\nBring inside decide loss rest. Black though information might send show for.",
+        "bio": "Lot responsibility use thought number model position less. More chair tree bank how.\nAvailable sit chance act. Lose also international interview animal."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
