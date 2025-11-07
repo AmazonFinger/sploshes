@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Hicks",
+    "age": 14,
+    "address": {
+        "street": "Michael Springs",
+        "city": "Chelseashire",
+        "state": "South Dakota",
+        "zip": "69732"
+    },
+    "contact": {
+        "phone": "(359)249-7331x8904",
+        "servicePhone": "800528321"
+    },
+    "birthday": "2011-15-08",
+    "ip": "181.66.28.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Final ever reflect quality.\nContinue piece require major positive example. Inside just save organization good dog environmental.",
+        "bio": "Project stock catch doctor country paper. Agency face one who tonight can television evening. Subject individual stop executive."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
